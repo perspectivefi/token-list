@@ -1,0 +1,27 @@
+{
+    "address": "0xF254228433443649BC5cED37E56C26cB5674F9af",
+    "chainId": 8453,
+    "name": "Spectra ERC4626 Wrapper: AntSeed Locked ANTS",
+    "symbol": "sw-lANTS",
+    "decimals": 18,
+    "logoURI": "/images/tokens/8453/0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263.svg",
+    "extensions": {
+        "underlying": "0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263",
+        "protocol": "AntSeed",
+        "externalLink": "https://antseed.com",
+        "vault": {
+            "chainId": 8453,
+            "address": "0xa87EE81b2C0Bc659307ca2D9ffdC38514DD85263",
+            "symbol": "ANTS",
+            "name": "AntSeed",
+            "decimals": 18,
+            "logoURI": "/images/tokens/8453/0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263.svg"
+        },
+        "ibtRoutes": {
+            "withdraw": false,
+            "redeem": false,
+            "wrap": false,
+            "unwrap": false
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "chainId": 1500000000,
+    "address": "CBW5332J2RUTSOIUESSNBNLESPEIEUG6G4LOQOAM6IP3ANORCMN5CPQB",
+    "name": "Staked avUSD",
+    "symbol": "savUSD",
+    "decimals": 7,
+    "logoURI": "/images/tokens/1500000000/cbw5332j2rutsoiuessnbnlespeieug6g4loqoam6ip3anorcmn5cpqb.svg",
+    "extensions": {
+        "protocol": "Avant"
+    }
+}

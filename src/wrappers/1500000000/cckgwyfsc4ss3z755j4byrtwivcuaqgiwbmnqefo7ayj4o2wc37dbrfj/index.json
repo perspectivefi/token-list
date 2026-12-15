@@ -1,0 +1,28 @@
+{
+    "chainId": 1500000000,
+    "address": "CCKGWYFSC4SS3Z755J4BYRTWIVCUAQGIWBMNQEFO7AYJ4O2WC37DBRFJ",
+    "name": "Spectra Wrapped savUSD",
+    "symbol": "sw-savUSD",
+    "decimals": 7,
+    "logoURI": "/images/tokens/1500000000/cckgwyfsc4ss3z755j4byrtwivcuaqgiwbmnqefo7ayj4o2wc37dbrfj.svg",
+    "extensions": {
+        "underlying": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+        "protocol": "Avant",
+        "vault": {
+            "chainId": 1500000000,
+            "address": "CBW5332J2RUTSOIUESSNBNLESPEIEUG6G4LOQOAM6IP3ANORCMN5CPQB",
+            "name": "Staked avUSD",
+            "symbol": "savUSD",
+            "decimals": 7,
+            "logoURI": "/images/tokens/1500000000/cbw5332j2rutsoiuessnbnlespeieug6g4loqoam6ip3anorcmn5cpqb.svg"
+        },
+        "ibtRoutes": {
+            "deposit": false,
+            "mint": false,
+            "withdraw": false,
+            "redeem": false,
+            "wrap": true,
+            "unwrap": true
+        }
+    }
+}

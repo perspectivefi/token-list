@@ -1,0 +1,21 @@
+{
+    "chainId": 1,
+    "address": "0xd0489586eA1f07767664E100F207E95aB9c8aFA8",
+    "name": "Spectra ERC4626 Wrapper: ETH Strategy Staked EARN",
+    "symbol": "sw-sEARN",
+    "decimals": 18,
+    "logoURI": "/images/tokens/1/0x106e54f413180953c5d251bcc3d82122b9c63daf.svg",
+    "extensions": {
+        "underlying": "0x106E54F413180953C5D251bcc3d82122b9c63dAf",
+        "protocol": "ETH Strategy",
+        "externalLink": "https://app.ethstrat.xyz/earn",
+        "vault": {
+            "chainId": 1,
+            "address": "0x106E54F413180953C5D251bcc3d82122b9c63dAf",
+            "name": "ETH Strategy Earn",
+            "symbol": "EARN",
+            "decimals": 18,
+            "logoURI": "/images/tokens/1/0x106e54f413180953c5d251bcc3d82122b9c63daf.svg"
+        }
+    }
+}

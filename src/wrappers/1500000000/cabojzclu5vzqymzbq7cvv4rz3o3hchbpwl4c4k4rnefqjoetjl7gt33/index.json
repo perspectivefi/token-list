@@ -1,0 +1,28 @@
+{
+    "chainId": 1500000000,
+    "address": "CABOJZCLU5VZQYMZBQ7CVV4RZ3O3HCHBPWL4C4K4RNEFQJOETJL7GT33",
+    "name": "Spectra Wrapped USPC",
+    "symbol": "sw-USPC",
+    "decimals": 7,
+    "logoURI": "/images/tokens/1500000000/cabojzclu5vzqymzbq7cvv4rz3o3hchbpwl4c4k4rnefqjoetjl7gt33.svg",
+    "extensions": {
+        "underlying": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+        "protocol": "Coinshift",
+        "vault": {
+            "chainId": 1500000000,
+            "address": "CCIMELDVXPSNVYLMZB3YA7X52IIETA63PLHBVQJGQW3WSGEKHUC3EAPC",
+            "name": "USPC",
+            "symbol": "USPC",
+            "decimals": 7,
+            "logoURI": "/images/tokens/1500000000/ccimeldvxpsnvylmzb3ya7x52iieta63plhbvqjgqw3wsgekhuc3eapc.svg"
+        },
+        "ibtRoutes": {
+            "deposit": false,
+            "mint": false,
+            "withdraw": false,
+            "redeem": false,
+            "wrap": true,
+            "unwrap": true
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "chainId": 1500000000,
+    "address": "CCIMELDVXPSNVYLMZB3YA7X52IIETA63PLHBVQJGQW3WSGEKHUC3EAPC",
+    "name": "USPC",
+    "symbol": "USPC",
+    "decimals": 7,
+    "logoURI": "/images/tokens/1500000000/ccimeldvxpsnvylmzb3ya7x52iieta63plhbvqjgqw3wsgekhuc3eapc.svg",
+    "extensions": {
+        "protocol": "Coinshift"
+    }
+}

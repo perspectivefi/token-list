@@ -9,6 +9,7 @@
         "underlying": "0x106E54F413180953C5D251bcc3d82122b9c63dAf",
         "protocol": "ETH Strategy",
         "externalLink": "https://app.ethstrat.xyz/earn",
+        "aprEndpoint": "https://api.spectra.finance/ibt-apr/mainnet/0xd0489586ea1f07767664e100f207e95ab9c8afa8",
         "vault": {
             "chainId": 1,
             "address": "0x106E54F413180953C5D251bcc3d82122b9c63dAf",
